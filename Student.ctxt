@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=Student
+comment1.params=studentId\ name\ age\ email\ department\ gpa
+comment1.target=Student(java.lang.String,\ java.lang.String,\ int,\ java.lang.String,\ java.lang.String,\ double)
+comment10.params=csv
+comment10.target=Student\ fromCsv(java.lang.String)
+comment11.params=
+comment11.target=java.lang.String\ toString()
+comment2.params=
+comment2.target=java.lang.String\ getStudentId()
+comment3.params=studentId
+comment3.target=void\ setStudentId(java.lang.String)
+comment4.params=
+comment4.target=java.lang.String\ getDepartment()
+comment5.params=department
+comment5.target=void\ setDepartment(java.lang.String)
+comment6.params=
+comment6.target=double\ getGpa()
+comment7.params=gpa
+comment7.target=void\ setGpa(double)
+comment8.params=
+comment8.target=java.lang.String\ getInfo()
+comment9.params=
+comment9.target=java.lang.String\ toCsv()
+numComments=12

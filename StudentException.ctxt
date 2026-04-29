@@ -1,0 +1,5 @@
+#BlueJ class context
+comment0.target=StudentException
+comment1.params=message
+comment1.target=StudentException(java.lang.String)
+numComments=2

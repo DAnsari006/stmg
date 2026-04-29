@@ -1,0 +1,10 @@
+ID,Name,Age,Email,Department,GPA
+250241,Danish Ansari,20,ansari.dan0141@gmail.com,CSE,3.61
+250242,Rakhi Mahato,20,250242ku.ac.bd@gmail.com,CSE,3.5
+250231,Afif Hussain,20,250231ku.ac.bd@gmail.com,CSE,3.7
+250205,Naymur  Rahaman,20,250205ku.ac.bd@gmail.com,CSE,3.5
+250229,Jubu,20,250229ku.ac.bd@gmail.com,CSE,3.77
+250234,Mahi,20,250234ku.ac.bd@gmail.com,CSE,3.75
+250235,Jibon Hussain,20,250235ku.ac.bd@gmail.com,CSE,3.77
+250141,Motab Ansari,23,250141,ECE,3.6
+250111,Ridoy,20,250211ku.ac.bd@gmail.com,BBA,3.5
